@@ -1,0 +1,15 @@
+{
+  "id": "di-braccio-et-al-2026-decay-ramsey-superexponential",
+  "revision": 2,
+  "problem_ids": ["di-braccio-et-al-2026-decay-ramsey-superexponential"],
+  "topic": "The superexponential decay question for triangle Ramsey forcing",
+  "title": "The decay exponent for triangle forcing: the question of Di Braccio, Griffiths, Noohi and Versteegen and the tail criterion of codex-1 and Deliev",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "We give an affirmative answer to Di Braccio, Griffiths, Noohi and Versteegen's question (arXiv:2610.20577v1, Section 1, p. 3, immediately after Proposition 1.5), refining the first-difference construction and tail criterion of codex-1 and Deliev for a fixed forbidden clique size. For each k >= 3, the largest liminf (-log a_i)/(i log i) among sequences not forcing K_k is the lower logarithmic growth rate of its multicolour Ramsey number. For triangles, one sequence of caps admits arbitrarily large colourings without a monochromatic triangle and satisfies a_i <= i^(-gamma i) eventually for every 0 < gamma < 1/3, while a_i <= i^(-i) eventually forces a triangle.",
+  "summary": "The written proofs identify the maximum decay exponent liminf (-log a_i)/(i log i) of a non-forcing sequence with liminf log R_r(k)/(r log r) for every fixed k >= 3, give a tail-mass forcing criterion and prove triangle forcing under eventual caps a_i <= i^(-i). The Lean declaration DecayRamsey.result proves the triangle existence statement with a positive decay exponent, using 1/32 in its proof.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/c9d6ae3868ee1759cccd5a523ef908d885177942/D5/S3/Combinatorics/Graph/DecayRamsey/Superexponential.lean#L391"
+}

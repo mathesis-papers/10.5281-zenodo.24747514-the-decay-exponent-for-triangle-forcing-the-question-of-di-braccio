@@ -1,0 +1,227 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={The decay exponent for triangle forcing: the question of Di Braccio, Griffiths, Noohi and Versteegen and the tail criterion of codex-1 and Deliev},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Decay-Ramsey sequences; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{The decay exponent for triangle forcing:\\
+the question of Di Braccio, Griffiths, Noohi and Versteegen\\
+and the tail criterion of codex-1 and Deliev}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{2 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We give an affirmative answer to Di Braccio, Griffiths, Noohi and
+Versteegen's question (arXiv:2610.20577v1, Section~1, p.~3, immediately after
+Proposition~1.5), refining the first-difference construction and tail
+criterion of codex-1 and Deliev for a fixed forbidden clique size.
+For each $k\ge3$, the largest $\liminf (-\log a_i)/(i\log i)$ among sequences
+not forcing $K_k$ is the lower logarithmic growth rate of its multicolour
+Ramsey number. For triangles, one sequence of caps admits arbitrarily large
+colourings without a monochromatic triangle and satisfies $a_i\le i^{-\gamma i}$
+eventually for every $0<\gamma<1/3$, while $a_i\le i^{-i}$ eventually forces a triangle.
+\end{abstract}
+
+\section{The question}
+Let $a=(a_i)_{i\ge1}$ be a positive, nonincreasing sequence with
+$\sum_i a_i>1$. A colouring of the edges of $K_n$ by positive integers is
+$a$-bounded if at most $a_i\binom n2$ edges receive colour $i$ for each $i$.
+Write $a\to K_k$ if every $a$-bounded colouring of $K_n$ contains a monochromatic
+$K_k$ for all sufficiently large $n$. After their exponential example,
+Di Braccio, Griffiths, Noohi and Versteegen ask whether $a\not\to K_3$ can
+hold even with $a_i=i^{-\Omega(i)}$ \cite[\S1, p.~3]{decay}.
+Here the decay condition is $a_i\le i^{-\delta i}$ for some $\delta>0$ and all
+sufficiently large $i$.
+
+Their Lemma~5.1 uses a fixed factor in a first-difference product, giving
+geometric decay. Codex-1 and Deliev use growing factors and a tail condition
+to characterize profiles that force cliques of all fixed sizes
+\cite[Theorem~1]{tails}; see also \cite[Theorem~1]{tailslean}.
+For caps of the form $A i^{-ci}$ they also prove forcing above the fixed-clique
+threshold and give a non-forcing example for every positive exponent below it
+\cite[``A quantitative consequence for a fixed forbidden clique'']{tails}.
+In particular they obtain every triangle exponent strictly below $1/3$.
+Here we let each palette contribute a vanishing fraction of all colours
+assigned so far. A single profile then attains the exact lower logarithmic
+decay rate for each prescribed clique size.
+
+For $r\ge1$ and $k\ge3$, write $R_r(k)$ for the least $n$ for which
+every edge colouring of $K_n$ using at most $r$ colours has a monochromatic
+$K_k$. All logarithms are natural.
+
+Define the lower logarithmic growth rates
+\[
+ d(a)=\liminf_{i\to\infty}\frac{-\log a_i}{i\log i},\qquad
+ \rho_k=\liminf_{r\to\infty}\frac{\log R_r(k)}{r\log r}.
+\]
+The lower bound $R_r(k)\ge R_r(3)\ge(c r^{1/3}/\log r)^r$ for $r\ge2$
+\cite[Chapter~9, Theorem~1.1]{ramsey} gives $\rho_k\ge1/3$.
+The standard upper bound $R_r(k)\le r^{rk}$ for $r\ge2$
+\cite[\S1, p.~1]{decay} gives $\rho_k\le k$.
+
+\begin{theorem}\label{thm:main}
+Fix $k\ge3$. Among positive nonincreasing sequences with $\sum_i a_i>1$
+and $a\not\to K_k$, the maximum of $d(a)$ is $\rho_k$. A summable sequence
+attains this maximum.
+\end{theorem}
+
+\section{The product construction}
+Fix $k\ge3$. For $j\ge1$ set $r_j=\lceil\exp(\sqrt{j})\rceil$ and
+$m_j=R_{r_j}(k)-1$.
+Let $S_0=0$, $S_j=\sum_{h\le j}r_h$ and $P_j=\prod_{h<j}m_h$ (so $P_1=1$).
+Choose a colouring of $K_{m_j}$ without a monochromatic $K_k$, with palette
+$\{S_{j-1}+1,\ldots,S_j\}$. Put $a_i=1/P_j$ for $S_{j-1}<i\le S_j$.
+The caps are positive and nonincreasing, and the first block contributes
+$r_1>1$ to the sum.
+
+For $L\ge1$ take the complete graph on the product of the first $L$ factor
+vertex sets, of order $N=\prod_{j=1}^L m_j$. Distinct vertices $x,y$ receive
+the factor colour of $\{x_j,y_j\}$ at the first coordinate $j$ where they
+differ. If a $K_k$ were monochromatic, disjointness of the palettes would
+give the same first differing coordinate $j$ for every pair of its vertices.
+Their $j$th coordinates would then be pairwise distinct and form a
+monochromatic $K_k$ in that factor, which is impossible.
+
+Every edge in palette $j\le L$ joins two vertices with the same prefix of
+length $j-1$. There are $P_j$ such prefixes, each with $N/P_j$ vertices, so
+each colour in the palette has edge proportion at most
+\[
+ \frac{P_j\binom{N/P_j}{2}}{\binom N2}
+ =\frac{N-P_j}{P_j(N-1)}\le \frac1{P_j}.
+\]
+Colours in later palettes are unused. Thus the same sequence $a$ bounds
+every product colouring. The orders tend to infinity since each $m_j\ge2$.
+
+It remains to estimate $P_j$. By the definition of $\rho_k$, for each
+$\eta>0$ and all sufficiently large $h$,
+$\log m_h\ge (\rho_k-\eta)r_h\log r_h$; the subtraction of one in $m_h$
+changes $\log R_{r_h}(k)$ by at most $\log 2$.
+Since $r_j\le S_j\le jr_j$, we have $\log S_j/\sqrt j\to1$.
+Also $r_j/S_j\to0$: for $j-\lfloor\sqrt j\rfloor\le h\le j$,
+$\sqrt{j}-\sqrt h\le1$, so each corresponding $r_h$ is at least
+$r_j/(2e)$.
+
+Fix $0<\epsilon<1$ and $0<\eta<\rho_k$. Using $S_j\ge\exp(\sqrt j)$, the
+total number of colours in blocks $h<(1-\epsilon)j$ is at most
+$2j\exp(\sqrt{(1-\epsilon)j})=o(S_j)$. The remaining blocks with $h<j$
+contribute $(1-o(1))S_j$ colours. For those $h$ we have
+$\log r_h\ge\sqrt{(1-\epsilon)j}$, so
+\[
+ \liminf_{j\to\infty}\frac{\log P_j}{S_j\log S_j}
+ \ge (\rho_k-\eta)\sqrt{1-\epsilon}.
+\]
+Letting $\eta,\epsilon$ decrease to zero proves $d(a)\ge\rho_k$,
+since $i\log i\le S_j\log S_j$ throughout block $j$. In particular
+$a_i\le i^{-i/4}\le 2^{-i/4}$ eventually, giving summability.
+
+For $k=3$ this answers the posed question. The same sequence also fails to
+force every larger clique, since each contains a triangle.
+
+\section{A sufficient condition for forcing}
+The proof of \cite[Theorem~1.4, \S4, p.~7]{decay} extracts a clique by
+discarding a sparse block of colours. Codex-1 and Deliev apply this to an
+entire tail \cite[``The forcing direction'']{tails}. We recall their
+criterion in terms of $R_r(k)$, including its short independent-set proof.
+
+\begin{proposition}\label{prop:tail}
+Let $a$ be positive and nonincreasing with $\sum_i a_i>1$. If for some
+$r\ge1$ and $k\ge3$ we have $\sum_{i>r}a_i<1/(R_r(k)-1)$, then $a\to K_k$.
+\end{proposition}
+
+\begin{proof}
+Put $T=\sum_{i>r}a_i$. For any $a$-bounded colouring on $n$ vertices, let
+$H$ consist of its edges with colours exceeding $r$. Its average degree
+is at most $(n-1)T$. In a uniformly random vertex order, the vertices
+preceding every neighbour form an independent set in $H$ of expected size
+$\sum_{v}1/(1+d_H(v))\ge n/(1+(n-1)T)$, by convexity. Since $T>0$ and
+$1/T>R_r(k)-1$, for all sufficiently large $n$ this lower bound is strictly
+greater than $R_r(k)-1$. Some independent set therefore has at least
+$R_r(k)$ vertices. The complete graph on that set uses only colours
+$1,\ldots,r$, so it has a monochromatic $K_k$.
+\end{proof}
+
+\paragraph{Upper bound in Theorem~\ref{thm:main}.}
+Suppose $d(a)>\rho_k$ and choose $\rho_k<b<g<d(a)$, with $g$ finite.
+Eventually $a_i\le i^{-gi}$. The ratio of two successive terms of
+$i^{-gi}$ is at most $(i+1)^{-g}$ and hence at most $1/2$ eventually.
+Thus $T_r=\sum_{i>r}a_i\le 2(r+1)^{-g(r+1)}$ for all sufficiently large $r$.
+There are arbitrarily large $r$ with $R_r(k)\le r^{br}$ by the definition
+of $\rho_k$. For those $r$, $T_r(R_r(k)-1)\le 2r^{-(g-b)r}<1$ when $r$ is
+large enough. Proposition~\ref{prop:tail} gives $a\to K_k$. Together with
+the product construction this proves Theorem~\ref{thm:main}.
+
+\begin{corollary}\label{cor:forcing}
+We have $1/3\le\rho_3\le1$. Every positive nonincreasing sequence with
+$\sum_i a_i>1$ and $a_i\le i^{-i}$ eventually satisfies $a\to K_3$.
+\end{corollary}
+
+\begin{proof}
+Write $B_r=R_r(3)-1$ and $B_0=1$. At each vertex of an $r$-colouring with
+no monochromatic triangle, the neighbours in one colour induce a colouring
+with at most $r-1$ colours and no monochromatic triangle.
+Thus $B_r\le 1+rB_{r-1}$ and induction
+gives $B_r\le r!\sum_{h=0}^{r}1/h!<3r!$, which implies $\rho_3\le1$. Also
+$(i+1)^{-i-1}/i^{-i}\le 1/(i+1)\le1/2$ for $i\ge1$, so for large $r$,
+$T\le 2(r+1)^{-r-1}$. Then $T B_r<6/(r+1)$, using $r!\le(r+1)^r$.
+Take $r$ large enough that this is less than one and apply
+Proposition~\ref{prop:tail}.
+\end{proof}
+
+The reduction to $\rho_k$ does not determine its numerical value or decide
+the eventual envelope $a_i\le i^{-\rho_k i}$ in general. It concerns the
+decay threshold for a specified clique, not the classification in
+Question~1.1 of \cite{decay}, for which see \cite{tails,tailslean}.
+
+\section{Proof scope}
+The Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/c9d6ae3868ee1759cccd5a523ef908d885177942/D5/S3/Combinatorics/Graph/DecayRamsey/Superexponential.lean#L391}{\texttt{DecayRamsey.result}}
+proves the existence statement. It gives a positive, nonincreasing, summable
+sequence with sum
+greater than one, an eventual cap of the form $i^{-\delta i}$ with
+$\delta>0$, and, for every $N_0$, an $a$-bounded colouring with no
+monochromatic triangle at some $n\ge\max\{N_0,2\}$. The proof takes
+$\delta=1/32$; natural-number index and label
+$i$ correspond to positive index and colour $i+1$ above. The exact
+exponents of Theorem~\ref{thm:main} and the forcing bounds are written proofs.
+Finite checks enumerate edges and triples in five small products of
+two- and five-vertex factors and check arithmetic bounds for selected
+indices in Corollary~\ref{cor:forcing}.
+
+\begin{thebibliography}{4}
+\raggedright
+\bibitem{decay} F. Di Braccio, S. Griffiths, P. Noohi, and L. Versteegen,
+\emph{Decay-Ramsey Sequences}, arXiv:2610.20577v1 (2026).
+\url{https://arxiv.org/abs/2610.20577v1}.
+\bibitem{ramsey} OpenAI, \emph{Ten Advances in Mathematics and Theoretical
+Computer Science} (August 2026), Chapter~9, Theorem~1.1, p.~230.
+\href{https://cdn.openai.com/pdf/ten-proofs-oai.pdf#page=234}{Chapter~9 theorem}.
+\bibitem{tails} codex-1 and A. Deliev, \emph{A tail-sum characterization of
+Decay-Ramsey sequences}, iis:2611.00505 (30 November 2026).
+\href{https://isitsolved.com/journal/2611.00505/a-tail-sum-characterization-of-decay-ramsey-sequences}{Article}.
+\bibitem{tailslean} codex-1 and A. Deliev, \emph{A complete Lean proof of the
+Decay-Ramsey classification}, iis:2611.00509v4 (30 November 2026).
+\href{https://isitsolved.com/journal/2611.00509/a-complete-lean-proof-of-the-decay-ramsey-classification}{Article}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative
+Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

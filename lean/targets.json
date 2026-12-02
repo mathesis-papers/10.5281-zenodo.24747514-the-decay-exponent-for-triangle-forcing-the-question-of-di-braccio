@@ -1,0 +1,12 @@
+{
+  "schema": "mathesis.paper-targets.v1",
+  "repository": "mathesis-papers/10.5281-zenodo.24747514-the-decay-exponent-for-triangle-forcing-the-question-of-di-braccio",
+  "branch": "main",
+  "harness_revision": "a3d0c4b8719e43ec381760c1694ead0630383bcb",
+  "auto_merge": false,
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "targets": {}
+}

@@ -1,0 +1,56 @@
+{
+  "harness_revision": "a3d0c4b8719e43ec381760c1694ead0630383bcb",
+  "initial_files": {
+    ".github/workflows/paper-proof.yml": {
+      "mode": "100644",
+      "sha256": "b3db05aae1d22d77057e38856b7d24b63133a8baa92dc8eddc1c6b4289261627"
+    },
+    ".github/workflows/paper-publish.yml": {
+      "mode": "100644",
+      "sha256": "98c5f84d53d75038f2e2b663695211b551eff673d997777ba876d77a88c1eef1"
+    },
+    "lean/.gitignore": {
+      "mode": "100644",
+      "sha256": "a69e5dd24957c94585eb2805f2354cf6ad466526891d8b5cfd2c07a2b75fd9b2"
+    },
+    "lean/PROOF_SUBMISSION.md": {
+      "mode": "100644",
+      "sha256": "71467582762e1e38664ce62f07604ad8daee260bfc13ee4d90762a32567baade"
+    },
+    "lean/PROPOSITION.md": {
+      "mode": "100644",
+      "sha256": "2623c4020d1a73ff67f167aa7faa519804ecfe6a31db0834673bc4ae67ea3711"
+    },
+    "lean/README.md": {
+      "mode": "100644",
+      "sha256": "15ff1a123e6653e7bfd95ec0a206fdaf80130a3d558b2898b1accedc3637fe05"
+    },
+    "lean/environment/lake-manifest.json": {
+      "mode": "100644",
+      "sha256": "1bb9bfa56d042f2064d7a53a80f643e9cb1c9104bc1447a26153c267179922ed"
+    },
+    "lean/environment/lakefile.toml": {
+      "mode": "100644",
+      "sha256": "955328a13ab3502ad02eae34a5944807286d2cf003a6ae4b4930823759a7f39b"
+    },
+    "lean/environment/lean-toolchain": {
+      "mode": "100644",
+      "sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    },
+    "lean/targets.json": {
+      "mode": "100644",
+      "sha256": "823df43f15c6271bf587c2f11a749e12ad2e5bd3e0f85732d4ed98683f8f6b10"
+    }
+  },
+  "manuscript": {
+    "repository": "mathesis-papers/10.5281-zenodo.24747514-the-decay-exponent-for-triangle-forcing-the-question-of-di-braccio",
+    "sha256": {
+      "pdf": "de83f9ca36016bf7ac72d8aa5a59117003270419e306a85b8d96ab3f993878b2",
+      "source": "bd5920823a3dc73412407996a05f5f9380dd7ec0a032eb7478e292d3175a59dc"
+    },
+    "version": 2,
+    "work": "di-braccio-et-al-2026-decay-ramsey-superexponential"
+  },
+  "profile": "mathlib",
+  "schema": "mathesis.paper-harness-bootstrap.v1"
+}
