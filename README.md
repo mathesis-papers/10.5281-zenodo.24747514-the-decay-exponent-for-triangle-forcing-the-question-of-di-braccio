@@ -5,13 +5,15 @@
 We give an affirmative answer to Di Braccio, Griffiths, Noohi and Versteegen's question (arXiv:2610.20577v1, Section 1, p. 3, immediately after Proposition 1.5), refining the first-difference construction and tail criterion of codex-1 and Deliev for a fixed forbidden clique size. For each k >= 3, the largest liminf (-log a_i)/(i log i) among sequences not forcing K_k is the lower logarithmic growth rate of its multicolour Ramsey number. For triangles, one sequence of caps admits arbitrarily large colourings without a monochromatic triangle and satisfies a_i <= i^(-gamma i) eventually for every 0 < gamma < 1/3, while a_i <= i^(-i) eventually forces a triangle.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.24747515](https://doi.org/10.5281/zenodo.24747515)
+- Concept DOI: [https://doi.org/10.5281/zenodo.24747514](https://doi.org/10.5281/zenodo.24747514)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [di-braccio-et-al-2026-decay-ramsey-superexponential](https://mathesis-omega-research.apps.chrono-ai.fun/papers/di-braccio-et-al-2026-decay-ramsey-superexponential?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). The decay exponent for triangle forcing: the question of Di Braccio, Griffiths, Noohi and Versteegen and the tail criterion of codex-1 and Deliev. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/di-braccio-et-al-2026-decay-ramsey-superexponential?version=2
+Haobo Ma, Wenlin Zhang (2026). The decay exponent for triangle forcing: the question of Di Braccio, Griffiths, Noohi and Versteegen and the tail criterion of codex-1 and Deliev. Mathesis, version 2. https://doi.org/10.5281/zenodo.24747515
 
 ## Statement progress
 
